@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:paddingStart="20dp"
+    android:paddingEnd="20dp"
+    android:layout_marginBottom="20dp">
+
+    <TextView
+        android:id="@+id/iteration"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="0.2"
+        android:text="@string/iteration"
+        android:textSize="18sp"
+        android:textColor="#757575" />
+
+    <TextView
+        android:id="@+id/time"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="0.4"
+        android:text="@string/timeFlagDisplay"
+        android:textSize="18sp"
+        android:textAlignment="center"
+        android:textColor="#757575" />
+
+    <TextView
+        android:id="@+id/totalTime"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="0.4"
+        android:text="@string/timeDisplay"
+        android:textSize="18sp"
+        android:textAlignment="textEnd"
+        android:textColor="@android:color/black" />
+
+</LinearLayout>

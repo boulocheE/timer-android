@@ -2,4 +2,5 @@
 <resources>
     <attr name="timerTitleStyle" format = "reference"/>
     <attr name="timerTimeDisplay" format = "reference"/>
+    <attr name="imageButtonStyle" format = "reference"/>
 </resources>
